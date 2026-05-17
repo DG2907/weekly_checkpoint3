@@ -1,0 +1,111 @@
+body {
+  margin: 0;
+  font-family: 'Verdana', sans-serif;
+  background-color: #e0f7fa;
+  color: #333;
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.app-container {
+  background-color: white;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  width: 100%;
+  max-width: 350px;
+  text-align: center;
+}
+
+h2 {
+  margin: 0 0 20px;
+  color: #00796b;
+  font-size: 1.5em;
+}
+
+button {
+  margin-bottom: 20px;
+  padding: 10px 20px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #00564d;
+}
+
+.items-list {
+  text-align: left;
+  display: inline-block;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.item-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.item-row input[type="checkbox"] {
+  transform: scale(1.2);
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.item-row select {
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+
+hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 20px 0;
+}
+
+.result-area {
+  background-color: #f9f9f9;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #eee;
+  text-align: left;
+}
+
+.result-area h2 {
+  margin: 0 0 15px;
+  font-size: 1.2em;
+  color: #333;
+  text-align: center;
+}
+
+.selected-list {
+  line-height: 1.6;
+}
+
+.selected-list > div {
+  border-bottom: 1px dashed #ddd;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+}
+
+.selected-list > div:last-child {
+  border-bottom: none;
+}
+
+.total-cost-text {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #d32f2f;
+  text-align: center;
+  margin-top: 15px;
+}

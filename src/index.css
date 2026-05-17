@@ -1,0 +1,5 @@
+/* Cleared to remove default vite template styles and match the requested simple UI */
+body {
+  margin: 0;
+  padding: 0;
+}
